@@ -1,0 +1,8 @@
+[ferestre]
+name=Ferestre
+baseurl=https://raw.githubusercontent.com/amr0th/ferestre-rpm/main/fedora/$basearch
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+gpgkey=https://raw.githubusercontent.com/amr0th/ferestre-rpm/main/RPM-GPG-KEY-ferestre
+metadata_expire=6h
