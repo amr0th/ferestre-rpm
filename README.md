@@ -15,8 +15,12 @@ dnf asks once to import the signing key:
 
 ```
 Ferestre packages <5495537+amr0th@users.noreply.github.com>
-F770 AC42 CAF0 AB96 2B24  C42D D25D 6323 7A1A 84F2
+283E 3BF4 0BB4 A345 54DA  7CBD 6F44 9853 1E72 261E
 ```
+
+Since Ferestre 0.1.33 the packages are signed with this key, which replaces
+`F770 AC42 CAF0 AB96 2B24  C42D D25D 6323 7A1A 84F2`. If you installed an
+earlier release, `sudo dnf upgrade` asks once to import the new key: accept it.
 
 ## How it works
 
